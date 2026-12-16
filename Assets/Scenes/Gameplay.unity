@@ -413,7 +413,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 242812355}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1475197877}
+        m_TargetAssemblyTypeName: CambiarModo, Assembly-CSharp
+        m_MethodName: CambiarAuto
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &242812355
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -668,7 +680,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 361702815}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1475197877}
+        m_TargetAssemblyTypeName: CambiarModo, Assembly-CSharp
+        m_MethodName: CambiarManual
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &361702815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2931,6 +2955,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cacead29552f2e47b9c99a11d5e24fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  SModoAuto: {fileID: 1475197872}
+  flag2: 0
+  BotonAutodefinitivo: {fileID: 1001269371}
+  BotonManual: {fileID: 363438703}
+  Button_Rojo: {fileID: 1746124845}
+  Button_Amarillo: {fileID: 363438703}
+  Button_Verde: {fileID: 586203584}
 --- !u!1 &1522744181
 GameObject:
   m_ObjectHideFlags: 0
